@@ -1,0 +1,305 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "research-and-citation",
+  "version": 1,
+  "title": "University Research and Citation",
+  "schools": [
+    {
+      "id": "research-and-citation-school",
+      "title": "Data and research",
+      "programmes": [
+        {
+          "id": "research-and-citation-programme",
+          "title": "University Research and Citation",
+          "description": "Turn a broad topic into an answerable question, evaluate sources, and paraphrase with attribution.",
+          "chapters": [
+            {
+              "id": "research-and-citation-chapter",
+              "title": "Research questions and sources",
+              "description": "Turn a broad topic into an answerable question, evaluate sources, and paraphrase with attribution.",
+              "lessons": [
+                {
+                  "id": "questions",
+                  "title": "From a topic to a question",
+                  "description": "Write a focused question that can guide a search.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "questions-objective",
+                      "title": "Write a focused question that can guide a search."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A topic names an area. A research question specifies what you want to know. ‘Transport on campus’ is a topic; ‘What difficulties do first-year students report when commuting to the 8 am lecture on weekdays?’ specifies a group, issue and context."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Check that the question can be answered with the time, permissions and information you have. If you have only a week, a narrowly framed study can be better than claiming to represent every student in Nigeria."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "questions-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "questions-objective",
+                      "prompt": "Which is the most focused question?",
+                      "explanation": "It defines the group, timing and information sought.",
+                      "answer": "What delays do first-year students report when commuting to weekday 8 am lectures?",
+                      "choices": [
+                        "What about transport?",
+                        "How does all transport affect everyone?",
+                        "What delays do first-year students report when commuting to weekday 8 am lectures?"
+                      ]
+                    },
+                    {
+                      "id": "questions-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "questions-objective",
+                      "prompt": "A broad topic and an answerable research question are the same.",
+                      "explanation": "The question narrows what you want to find out.",
+                      "answer": false
+                    },
+                    {
+                      "id": "questions-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "questions-objective",
+                      "prompt": "What should you do when a project is too large for your time and access?",
+                      "explanation": "A smaller realistic question allows evidence to be collected and interpreted honestly.",
+                      "answer": "Narrow the question",
+                      "choices": [
+                        "Stop defining the group",
+                        "Narrow the question",
+                        "Promise a nationwide answer anyway"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "questions-card-1",
+                      "objectiveId": "questions-objective",
+                      "front": "What do you call the specific question a study sets out to answer?",
+                      "back": "research question",
+                      "explanation": "It is more focused than the topic.",
+                      "answers": [
+                        "research question"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "questions-card-2",
+                      "objectiveId": "questions-objective",
+                      "front": "In a study question, ‘first-year students’ identifies which part of the scope?",
+                      "back": "population",
+                      "explanation": "It identifies the group under study.",
+                      "answers": [
+                        "population",
+                        "group",
+                        "target population"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "evaluate-sources",
+                  "title": "Evaluate a source before relying on it",
+                  "description": "Check relevance, methods and publication context.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "questions"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "evaluate-sources-objective",
+                      "title": "Check relevance, methods and publication context."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "Ask whether a source actually answers your question, who wrote it, how the evidence was gathered, and when it was published. A recent headline may be relevant but provide no way to inspect the numbers behind it."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Look for the original report or dataset when a second source summarises it. Read the relevant parts, including the setting and study limitations. Multiple articles repeating the same report do not count as multiple independent observations."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "evaluate-sources-exercise-1",
+                      "type": "multi",
+                      "objectiveId": "evaluate-sources-objective",
+                      "prompt": "Which checks help you assess a source?",
+                      "explanation": "Relevance and methods matter more than repetitions of a claim.",
+                      "answer": [
+                        "Inspect the methods",
+                        "Check whether it covers the target group"
+                      ],
+                      "choices": [
+                        "Assume the headline proves the conclusion",
+                        "Inspect the methods",
+                        "Check whether it covers the target group",
+                        "Count how many times a claim is reposted"
+                      ]
+                    },
+                    {
+                      "id": "evaluate-sources-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "evaluate-sources-objective",
+                      "prompt": "Five posts copying one report provide five independent sources of evidence.",
+                      "explanation": "The underlying observations still come from one report.",
+                      "answer": false
+                    },
+                    {
+                      "id": "evaluate-sources-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "evaluate-sources-objective",
+                      "prompt": "A news story presents a statistic from a survey. What should you check if possible?",
+                      "explanation": "The original report may identify methods, participants and limitations.",
+                      "answer": "The survey’s original report",
+                      "choices": [
+                        "Only the story’s headline",
+                        "A second repost of the headline",
+                        "The survey’s original report"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "evaluate-sources-card-1",
+                      "objectiveId": "evaluate-sources-objective",
+                      "front": "What term describes sources that do not merely repeat the same underlying evidence?",
+                      "back": "independent sources",
+                      "explanation": "Independence matters when comparing support.",
+                      "answers": [
+                        "independent sources",
+                        "independent"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "evaluate-sources-card-2",
+                      "objectiveId": "evaluate-sources-objective",
+                      "front": "Which section of a study explains how evidence was gathered?",
+                      "back": "methods",
+                      "explanation": "Read this to assess how strongly the data support the claim.",
+                      "answers": [
+                        "methods",
+                        "methodology",
+                        "method"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "cite",
+                  "title": "Paraphrase and cite",
+                  "description": "Summarise a source without hiding whose idea it is.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "evaluate-sources"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "cite-objective",
+                      "title": "Summarise a source without hiding whose idea it is."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A paraphrase expresses someone else’s idea accurately in your own wording and structure. It still requires attribution. A direct quotation keeps the exact wording, distinguishes it as a quotation, and cites the source under your course’s rules."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Take a note with the source details before drafting, then write from your understanding rather than swapping a few words in the original sentence. Follow your department’s requested citation style and verify page numbers and author names against the original material."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "cite-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "cite-objective",
+                      "prompt": "You summarise another author’s argument in your own words. What must you still do?",
+                      "explanation": "Attribution is needed when the idea comes from someone else.",
+                      "answer": "Cite the source",
+                      "choices": [
+                        "Remove the original author from your notes",
+                        "Cite the source",
+                        "Present it as entirely your own"
+                      ]
+                    },
+                    {
+                      "id": "cite-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "cite-objective",
+                      "prompt": "Changing a few words while keeping the source’s sentence structure always makes a sound paraphrase.",
+                      "explanation": "Rephrase the structure and expression, represent the idea faithfully and cite it.",
+                      "answer": false
+                    },
+                    {
+                      "id": "cite-exercise-3",
+                      "type": "fill",
+                      "objectiveId": "cite-objective",
+                      "prompt": "What is the term for expressing another author’s idea accurately in your own words?",
+                      "explanation": "Paraphrasing still needs a citation.",
+                      "answer": [
+                        "paraphrasing",
+                        "paraphrase"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "cite-card-1",
+                      "objectiveId": "cite-objective",
+                      "front": "What do you call a passage reproduced word for word?",
+                      "back": "quotation",
+                      "explanation": "Mark exact words as a quotation and cite their source.",
+                      "answers": [
+                        "quotation",
+                        "quote",
+                        "direct quotation"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "cite-card-2",
+                      "objectiveId": "cite-objective",
+                      "front": "What must you provide even when you paraphrase someone else’s idea?",
+                      "back": "citation",
+                      "explanation": "The reader should be able to locate the original.",
+                      "answers": [
+                        "citation",
+                        "attribution",
+                        "a citation"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

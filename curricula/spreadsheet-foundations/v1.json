@@ -1,0 +1,291 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "spreadsheet-foundations",
+  "version": 1,
+  "title": "Spreadsheet Foundations",
+  "schools": [
+    {
+      "id": "spreadsheet-foundations-school",
+      "title": "Digital skills",
+      "programmes": [
+        {
+          "id": "spreadsheet-foundations-programme",
+          "title": "Spreadsheet Foundations",
+          "description": "Build reliable spreadsheet formulas with ranges, fixed references and functions for study records.",
+          "chapters": [
+            {
+              "id": "spreadsheet-foundations-chapter",
+              "title": "Cells, formulas and totals",
+              "description": "Build reliable spreadsheet formulas with ranges, fixed references and functions for study records.",
+              "lessons": [
+                {
+                  "id": "cells",
+                  "title": "Cells and formulas",
+                  "description": "Read cell addresses and use a formula that updates with source values.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "cells-objective",
+                      "title": "Read cell addresses and use a formula that updates with source values."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A cell address pairs a column letter with a row number: B4 means column B, row 4. A range such as B2:B5 includes the endpoints and the cells between them."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Start a spreadsheet formula with =. The expression =B2*C2 multiplies the two referenced values. If they are 3 and 700, it calculates 2100. Using references rather than typed totals means changing a source value updates the result."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "cells-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "cells-objective",
+                      "prompt": "Which address is column C, row 7?",
+                      "explanation": "In standard A1 notation, the column comes before the row.",
+                      "answer": "C7",
+                      "choices": [
+                        "7C",
+                        "C:7",
+                        "C7"
+                      ]
+                    },
+                    {
+                      "id": "cells-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "cells-objective",
+                      "prompt": "What is the result of =B2*C2 when B2 is 4 and C2 is 250?",
+                      "explanation": "The formula multiplies 4 by 250.",
+                      "answer": [
+                        "1000",
+                        "1,000"
+                      ]
+                    },
+                    {
+                      "id": "cells-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "cells-objective",
+                      "prompt": "B2:B5 includes B2 and B5.",
+                      "explanation": "A colon range is inclusive.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "cells-card-1",
+                      "objectiveId": "cells-objective",
+                      "front": "What character starts a spreadsheet formula?",
+                      "back": "=",
+                      "explanation": "An equals sign signals a computation.",
+                      "answers": [
+                        "="
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "cells-card-2",
+                      "objectiveId": "cells-objective",
+                      "front": "How many cells are in B2:B5?",
+                      "back": "4",
+                      "explanation": "The cells are B2, B3, B4 and B5.",
+                      "answers": [
+                        "4"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "references",
+                  "title": "Relative and absolute references",
+                  "description": "Lock a reference when copying a formula to other rows.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "cells"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "references-objective",
+                      "title": "Lock a reference when copying a formula to other rows."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "Relative references adjust when copied. Copying =B2*C2 down one row typically gives =B3*C3. The row numbers move with the formula."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Dollar signs lock the relevant part of a reference. In =B2*$E$1, the B2 reference adjusts when copied down, but $E$1 stays fixed. This helps when a single rate or conversion factor is reused for many rows."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "references-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "references-objective",
+                      "prompt": "Which reference locks both the column E and the row 1?",
+                      "explanation": "Each dollar sign locks the part that follows it.",
+                      "answer": "$E$1",
+                      "choices": [
+                        "E$1",
+                        "$E1",
+                        "$E$1",
+                        "E1"
+                      ]
+                    },
+                    {
+                      "id": "references-exercise-2",
+                      "type": "choice",
+                      "objectiveId": "references-objective",
+                      "prompt": "After copying =B2*$E$1 down one row, what formula is produced?",
+                      "explanation": "B2 moves to B3; $E$1 stays fixed.",
+                      "answer": "=B3*$E$1",
+                      "choices": [
+                        "=B3*$E$1",
+                        "=B3*$E$2",
+                        "=B2*$E$1"
+                      ]
+                    },
+                    {
+                      "id": "references-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "references-objective",
+                      "prompt": "Without a lock, a relative row number changes when copied down.",
+                      "explanation": "References adjust to the destination position by default.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "references-card-1",
+                      "objectiveId": "references-objective",
+                      "front": "Type an absolute reference to column D, row 3.",
+                      "back": "$D$3",
+                      "explanation": "Lock both parts with dollar signs.",
+                      "answers": [
+                        "$D$3"
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "references-card-2",
+                      "objectiveId": "references-objective",
+                      "front": "What word describes a reference that adjusts when copied?",
+                      "back": "relative",
+                      "explanation": "For example, A1 is a relative reference.",
+                      "answers": [
+                        "relative",
+                        "relative reference"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "summary-functions",
+                  "title": "Totals and quick checks",
+                  "description": "Choose SUM, AVERAGE or COUNT for the question you need to answer.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "references"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "summary-functions-objective",
+                      "title": "Choose SUM, AVERAGE or COUNT for the question you need to answer."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "SUM adds numeric values in a range. AVERAGE divides their sum by the number of numeric entries. In standard spreadsheet implementations, a blank cell in a referenced range is not counted by AVERAGE, while a typed 0 is a numeric entry."
+                    },
+                    {
+                      "type": "text",
+                      "text": "COUNT counts numeric cells when given a referenced range. Use it to confirm how many numbers were included. If quantities in B2:B4 are 2, blank and 8, SUM gives 10, AVERAGE gives 5 and COUNT gives 2."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "summary-functions-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "summary-functions-objective",
+                      "prompt": "You need the total of B2:B10. Which function is appropriate?",
+                      "explanation": "SUM adds the range’s numeric values.",
+                      "answer": "SUM",
+                      "choices": [
+                        "AVERAGE",
+                        "COUNT",
+                        "SUM"
+                      ]
+                    },
+                    {
+                      "id": "summary-functions-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "summary-functions-objective",
+                      "prompt": "If B2:B4 contains 2, blank, and 8, what does AVERAGE(B2:B4) produce?",
+                      "explanation": "The blank is excluded, so (2 + 8) ÷ 2 = 5.",
+                      "answer": [
+                        "5"
+                      ]
+                    },
+                    {
+                      "id": "summary-functions-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "summary-functions-objective",
+                      "prompt": "A zero typed into a referenced range counts as a numeric entry for COUNT.",
+                      "explanation": "Zero is a number; a blank is not.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "summary-functions-card-1",
+                      "objectiveId": "summary-functions-objective",
+                      "front": "What function counts numeric cells in a referenced range?",
+                      "back": "COUNT",
+                      "explanation": "COUNT and SUM have different purposes.",
+                      "answers": [
+                        "COUNT"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "summary-functions-card-2",
+                      "objectiveId": "summary-functions-objective",
+                      "front": "What function finds the arithmetic mean of numeric entries?",
+                      "back": "AVERAGE",
+                      "explanation": "Check how blanks and zero values are handled.",
+                      "answers": [
+                        "AVERAGE"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

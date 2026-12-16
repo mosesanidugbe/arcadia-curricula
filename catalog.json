@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "ss3-mathematics-essentials",
+      "version": 1,
+      "description": "Practise linear equations, factorising quadratics, and percentage change through short worked examples and recall questions.",
+      "author": "Arcadia",
+      "category": "Mathematics",
+      "difficulty": "intermediate",
+      "language": "en-NG",
+      "featured": true,
+      "prerequisites": [
+        "Basic arithmetic"
+      ],
+      "title": "SS3 Mathematics Essentials",
+      "path": "curricula/ss3-mathematics-essentials/v1.json",
+      "chapters": [
+        "Algebra and percentages"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 13184,
+      "sha256": "36da35ddfafc9e4b104790a3813aa67316cfbb58bc02c0bd1efdedb308323832"
+    },
+    {
+      "id": "javascript-fundamentals",
+      "version": 1,
+      "description": "Learn when to use const or let, write exact comparisons, and trace function inputs and return values.",
+      "author": "Arcadia",
+      "category": "Computing",
+      "difficulty": "beginner",
+      "language": "en",
+      "featured": true,
+      "prerequisites": [],
+      "title": "JavaScript Fundamentals",
+      "path": "curricula/javascript-fundamentals/v1.json",
+      "chapters": [
+        "First steps in JavaScript"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 13040,
+      "sha256": "d5e670875c97e269de4956307c665f37b34cafc55a64b69911fe6bc40b1ac609"
+    },
+    {
+      "id": "beginner-japanese",
+      "version": 1,
+      "description": "Learn common greetings, a short self-introduction and polite ways to thank or get someone’s attention. Includes kana and romaji.",
+      "author": "Arcadia",
+      "category": "Languages",
+      "difficulty": "beginner",
+      "language": "en",
+      "featured": false,
+      "prerequisites": [],
+      "title": "Japanese for Beginners",
+      "path": "curricula/beginner-japanese/v1.json",
+      "chapters": [
+        "First everyday phrases"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 13921,
+      "sha256": "a4cc2d4d7f018ae82ef4233a07875b2f0bf7c0d312acb21e75d0254252e74f6e"
+    },
+    {
+      "id": "english-academic-vocabulary",
+      "version": 1,
+      "description": "Use precise vocabulary for arguments, project constraints and cautious conclusions, with campus examples.",
+      "author": "Arcadia",
+      "category": "Languages",
+      "difficulty": "intermediate",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": [
+        "Intermediate English"
+      ],
+      "title": "English Vocabulary for University",
+      "path": "curricula/english-academic-vocabulary/v1.json",
+      "chapters": [
+        "Words for academic writing"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 14759,
+      "sha256": "1116625733ddc06de38848f1bacaf3754f9c6e45a28896bb2928ba2446930e72"
+    },
+    {
+      "id": "introductory-statistics",
+      "version": 1,
+      "description": "Identify kinds of data, calculate useful summaries, and avoid overclaiming from convenience samples.",
+      "author": "Arcadia",
+      "category": "Data and research",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": true,
+      "prerequisites": [
+        "Basic arithmetic"
+      ],
+      "title": "Introductory Statistics for University",
+      "path": "curricula/introductory-statistics/v1.json",
+      "chapters": [
+        "Describing data and samples"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 13941,
+      "sha256": "d9099678d86af69a0225b126b63f1207c1276f4b16add0624cf60a28f05cda2c"
+    },
+    {
+      "id": "research-and-citation",
+      "version": 1,
+      "description": "Turn a broad topic into an answerable question, evaluate sources, and paraphrase with attribution.",
+      "author": "Arcadia",
+      "category": "Data and research",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": [],
+      "title": "University Research and Citation",
+      "path": "curricula/research-and-citation/v1.json",
+      "chapters": [
+        "Research questions and sources"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 14834,
+      "sha256": "85e6b0de4c1017418b2157ab635b93de07e1bebfd2879bd72e01ffec560344af"
+    },
+    {
+      "id": "spreadsheet-foundations",
+      "version": 1,
+      "description": "Build reliable spreadsheet formulas with ranges, fixed references and functions for study records.",
+      "author": "Arcadia",
+      "category": "Digital skills",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": [],
+      "title": "Spreadsheet Foundations",
+      "path": "curricula/spreadsheet-foundations/v1.json",
+      "chapters": [
+        "Cells, formulas and totals"
+      ],
+      "chapterCount": 1,
+      "lessonCount": 3,
+      "size": 12904,
+      "sha256": "bd0eeaa527de4db19e41904b59ddf9b215e3578628a5ee7b809d90660856b74f"
+    }
+  ]
+}

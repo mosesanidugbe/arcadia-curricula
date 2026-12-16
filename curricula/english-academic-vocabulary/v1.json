@@ -1,0 +1,313 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "english-academic-vocabulary",
+  "version": 1,
+  "title": "English Vocabulary for University",
+  "schools": [
+    {
+      "id": "english-academic-vocabulary-school",
+      "title": "Languages",
+      "programmes": [
+        {
+          "id": "english-academic-vocabulary-programme",
+          "title": "English Vocabulary for University",
+          "description": "Use precise vocabulary for arguments, project constraints and cautious conclusions, with campus examples.",
+          "chapters": [
+            {
+              "id": "english-academic-vocabulary-chapter",
+              "title": "Words for academic writing",
+              "description": "Use precise vocabulary for arguments, project constraints and cautious conclusions, with campus examples.",
+              "lessons": [
+                {
+                  "id": "claims",
+                  "title": "Claim, evidence and implication",
+                  "description": "Distinguish what is said from what supports it.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "claims-objective",
+                      "title": "Distinguish what is said from what supports it."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A claim is a statement someone asks you to accept. Evidence is the information offered in support. ‘The reading room is usually full at noon’ is a claim. A record of seat counts at noon over several weeks is a possible source of evidence."
+                    },
+                    {
+                      "type": "text",
+                      "text": "An implication is a consequence or conclusion that follows from an idea or observation. If every seat is normally full by noon, one practical implication could be that someone who needs a seat should arrive earlier. The observed count by itself does not tell you why the room is full."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "claims-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "claims-objective",
+                      "prompt": "An essay says ‘Evening classes improve attendance.’ In that sentence, what is it making?",
+                      "explanation": "It is asserting something. Evidence would be the material used to support it.",
+                      "answer": "A claim",
+                      "choices": [
+                        "An implication",
+                        "A measurement",
+                        "A claim"
+                      ]
+                    },
+                    {
+                      "id": "claims-exercise-2",
+                      "type": "match",
+                      "objectiveId": "claims-objective",
+                      "prompt": "Pair each term with its role.",
+                      "explanation": "Separate the assertion, its support and what follows from it.",
+                      "pairs": [
+                        {
+                          "left": "Claim",
+                          "right": "The idea to be supported"
+                        },
+                        {
+                          "left": "Evidence",
+                          "right": "Information used as support"
+                        },
+                        {
+                          "left": "Implication",
+                          "right": "A consequence of an idea"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "claims-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "claims-objective",
+                      "prompt": "A conclusion and the evidence offered for it are always the same thing.",
+                      "explanation": "Evidence supports a conclusion, but the roles differ.",
+                      "answer": false
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "claims-card-1",
+                      "objectiveId": "claims-objective",
+                      "front": "What term means information offered in support of a claim?",
+                      "back": "evidence",
+                      "explanation": "Examples include measurements, documents and credible testimony.",
+                      "answers": [
+                        "evidence"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "claims-card-2",
+                      "objectiveId": "claims-objective",
+                      "front": "What word means a consequence that follows from an idea?",
+                      "back": "implication",
+                      "explanation": "An implication may be practical or logical.",
+                      "answers": [
+                        "implication"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "constraints",
+                  "title": "Constraint, assumption and trade-off",
+                  "description": "Use precise words to explain a project decision.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "claims"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "constraints-objective",
+                      "title": "Use precise words to explain a project decision."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A constraint limits what you can do. ‘We have ₦5,000 left for printing’ is a budget constraint. An assumption is something you treat as true when planning without having established it; ‘The printer will be open on Saturday’ may be an assumption."
+                    },
+                    {
+                      "type": "text",
+                      "text": "A trade-off involves giving up some of one benefit to gain another. Printing more cheaply might let you distribute more copies, but make colour diagrams less readable. A good explanation names both sides rather than calling the choice simply good or bad."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "constraints-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "constraints-objective",
+                      "prompt": "You plan a meeting on the belief that the room will be free, but nobody has checked. What is that belief?",
+                      "explanation": "You are treating an unconfirmed condition as true.",
+                      "answer": "An assumption",
+                      "choices": [
+                        "A trade-off",
+                        "An assumption",
+                        "Evidence"
+                      ]
+                    },
+                    {
+                      "id": "constraints-exercise-2",
+                      "type": "match",
+                      "objectiveId": "constraints-objective",
+                      "prompt": "Match the term with the example.",
+                      "explanation": "A limit, a presumed condition and an exchange have distinct roles.",
+                      "pairs": [
+                        {
+                          "left": "Constraint",
+                          "right": "One-hour room booking"
+                        },
+                        {
+                          "left": "Assumption",
+                          "right": "Expecting the projector to work"
+                        },
+                        {
+                          "left": "Trade-off",
+                          "right": "Fewer slides in exchange for more discussion time"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "constraints-exercise-3",
+                      "type": "fill",
+                      "objectiveId": "constraints-objective",
+                      "prompt": "Complete the sentence: ‘There is a ______ between battery life and screen brightness.’",
+                      "explanation": "One benefit can decline as the other improves.",
+                      "answer": [
+                        "trade-off",
+                        "tradeoff",
+                        "trade off"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "constraints-card-1",
+                      "objectiveId": "constraints-objective",
+                      "front": "What word means a limit that restricts what can be done?",
+                      "back": "constraint",
+                      "explanation": "A deadline or small budget can be a constraint.",
+                      "answers": [
+                        "constraint"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "constraints-card-2",
+                      "objectiveId": "constraints-objective",
+                      "front": "What term means giving up one benefit to gain another?",
+                      "back": "trade-off",
+                      "explanation": "Specify what you gain and what you give up.",
+                      "answers": [
+                        "trade-off",
+                        "tradeoff",
+                        "trade off"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "hedging",
+                  "title": "Cautious conclusions",
+                  "description": "Explain the difference between suggest and establish.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "constraints"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "hedging-objective",
+                      "title": "Explain the difference between suggest and establish."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "To suggest is to indicate a possibility. To establish is to show something with adequate support for the context. A small survey can suggest that study hours matter without establishing that increasing study hours causes higher grades."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Hedging makes the strength of a statement fit the evidence. Phrases such as ‘the results suggest’ and ‘in this sample’ can prevent overclaiming. The point is precision, not vague language everywhere."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "hedging-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "hedging-objective",
+                      "prompt": "Which sentence is best supported by a small convenience survey?",
+                      "explanation": "It limits the conclusion to what the survey can reasonably indicate.",
+                      "answer": "The responses suggest that some students prefer morning tutorials.",
+                      "choices": [
+                        "The responses suggest that some students prefer morning tutorials.",
+                        "All students prefer morning tutorials.",
+                        "Morning tutorials cause higher grades."
+                      ]
+                    },
+                    {
+                      "id": "hedging-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "hedging-objective",
+                      "prompt": "When you say that evidence ‘suggests’ something, you necessarily mean it proves it.",
+                      "explanation": "Suggest indicates a possibility and does not guarantee proof.",
+                      "answer": false
+                    },
+                    {
+                      "id": "hedging-exercise-3",
+                      "type": "fill",
+                      "objectiveId": "hedging-objective",
+                      "prompt": "The academic term for moderating the strength of a claim is ______.",
+                      "explanation": "Hedging acknowledges uncertainty or limits.",
+                      "answer": [
+                        "hedging"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "hedging-card-1",
+                      "objectiveId": "hedging-objective",
+                      "front": "Which verb is more cautious: establish or suggest?",
+                      "back": "suggest",
+                      "explanation": "Use suggest when the support is not strong enough to assert certainty.",
+                      "answers": [
+                        "suggest"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "hedging-card-2",
+                      "objectiveId": "hedging-objective",
+                      "front": "What is the term for moderating how strongly you state a claim?",
+                      "back": "hedging",
+                      "explanation": "Choose language that matches the evidence.",
+                      "answers": [
+                        "hedging"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

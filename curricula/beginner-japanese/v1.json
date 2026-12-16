@@ -1,0 +1,306 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "beginner-japanese",
+  "version": 1,
+  "title": "Japanese for Beginners",
+  "schools": [
+    {
+      "id": "beginner-japanese-school",
+      "title": "Languages",
+      "programmes": [
+        {
+          "id": "beginner-japanese-programme",
+          "title": "Japanese for Beginners",
+          "description": "Learn common greetings, a short self-introduction and polite ways to thank or get someone’s attention. Includes kana and romaji.",
+          "chapters": [
+            {
+              "id": "beginner-japanese-chapter",
+              "title": "First everyday phrases",
+              "description": "Learn common greetings, a short self-introduction and polite ways to thank or get someone’s attention. Includes kana and romaji.",
+              "lessons": [
+                {
+                  "id": "greetings",
+                  "title": "Greetings by time of day",
+                  "description": "Choose a simple greeting for a familiar context.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "greetings-objective",
+                      "title": "Choose a simple greeting for a familiar context."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "こんにちは (konnichiwa) is a common daytime greeting. おはようございます (ohayō gozaimasu) is a polite morning greeting. こんばんは (konbanwa) is an evening greeting."
+                    },
+                    {
+                      "type": "text",
+                      "text": "The written は is usually read ha, but is pronounced wa at the end of こんにちは and こんばんは. These are set greeting expressions; learn the whole phrase as a unit."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "greetings-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "greetings-objective",
+                      "prompt": "Which is a polite greeting in the morning?",
+                      "explanation": "おはようございます is the polite morning greeting.",
+                      "answer": "おはようございます",
+                      "choices": [
+                        "こんにちは",
+                        "こんばんは",
+                        "おはようございます"
+                      ]
+                    },
+                    {
+                      "id": "greetings-exercise-2",
+                      "type": "match",
+                      "objectiveId": "greetings-objective",
+                      "prompt": "Match each greeting to its typical time.",
+                      "explanation": "Each is used in a different time-of-day context.",
+                      "pairs": [
+                        {
+                          "left": "おはようございます",
+                          "right": "morning"
+                        },
+                        {
+                          "left": "こんにちは",
+                          "right": "daytime"
+                        },
+                        {
+                          "left": "こんばんは",
+                          "right": "evening"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "greetings-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "greetings-objective",
+                      "prompt": "The final は in こんにちは is pronounced wa.",
+                      "explanation": "The fixed expression ends in wa despite the spelling は.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "greetings-card-1",
+                      "objectiveId": "greetings-objective",
+                      "front": "Type the Japanese evening greeting in kana or romaji.",
+                      "back": "こんばんは",
+                      "explanation": "Use this greeting when meeting someone in the evening.",
+                      "answers": [
+                        "こんばんは",
+                        "konbanwa"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "greetings-card-2",
+                      "objectiveId": "greetings-objective",
+                      "front": "What time of day is おはようございます used?",
+                      "back": "morning",
+                      "explanation": "It is the polite morning greeting.",
+                      "answers": [
+                        "morning"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "introductions",
+                  "title": "A short introduction",
+                  "description": "Separate your name from the polite ending です.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "greetings"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "introductions-objective",
+                      "title": "Separate your name from the polite ending です."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "はじめまして (hajimemashite) is a customary opening when meeting someone for the first time. Then say your name with です (desu): アダです means ‘I’m Ada’ in that context."
+                    },
+                    {
+                      "type": "text",
+                      "text": "わたしはアダです (watashi wa Ada desu) is also possible. Here は marks the topic and is read wa. You can often leave わたしは out when it is clear you are introducing yourself. Names written in katakana can vary with pronunciation."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "introductions-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "introductions-objective",
+                      "prompt": "Which phrase can open a first introduction?",
+                      "explanation": "はじめまして is suitable when meeting for the first time.",
+                      "answer": "はじめまして",
+                      "choices": [
+                        "おはようございます",
+                        "はじめまして",
+                        "こんばんは"
+                      ]
+                    },
+                    {
+                      "id": "introductions-exercise-2",
+                      "type": "choice",
+                      "objectiveId": "introductions-objective",
+                      "prompt": "In わたしはアダです, which part is the name?",
+                      "explanation": "アダ represents Ada in this example.",
+                      "answer": "アダ",
+                      "choices": [
+                        "アダ",
+                        "わたし",
+                        "です"
+                      ]
+                    },
+                    {
+                      "id": "introductions-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "introductions-objective",
+                      "prompt": "The topic marker は is pronounced ha in わたしはアダです.",
+                      "explanation": "This grammatical particle is pronounced wa.",
+                      "answer": false
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "introductions-card-1",
+                      "objectiveId": "introductions-objective",
+                      "front": "Type the polite ending desu in hiragana.",
+                      "back": "です",
+                      "explanation": "In アダです it follows the name.",
+                      "answers": [
+                        "です"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "introductions-card-2",
+                      "objectiveId": "introductions-objective",
+                      "front": "How is the topic marker は pronounced? Type in romaji.",
+                      "back": "wa",
+                      "explanation": "The grammatical particle は is pronounced wa.",
+                      "answers": [
+                        "wa"
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "thanks",
+                  "title": "Thanks and apologies",
+                  "description": "Recognise polite thanks and an expression for getting attention.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "introductions"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "thanks-objective",
+                      "title": "Recognise polite thanks and an expression for getting attention."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "ありがとうございます (arigatō gozaimasu) is a polite way to thank someone. ありがとう (arigatō) is shorter and less formal. With someone you have just met, the longer form is usually a safer choice."
+                    },
+                    {
+                      "type": "text",
+                      "text": "すみません (sumimasen) can mean ‘excuse me’ or ‘sorry’, depending on context. If you need to get a stranger’s attention to ask a question, すみません is an appropriate opener."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "thanks-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "thanks-objective",
+                      "prompt": "A shop assistant has helped you. Which answer is polite thanks?",
+                      "explanation": "ありがとうございます thanks someone politely.",
+                      "answer": "ありがとうございます",
+                      "choices": [
+                        "はじめまして",
+                        "こんばんは",
+                        "ありがとうございます"
+                      ]
+                    },
+                    {
+                      "id": "thanks-exercise-2",
+                      "type": "choice",
+                      "objectiveId": "thanks-objective",
+                      "prompt": "What can you say to get a stranger’s attention politely?",
+                      "explanation": "すみません can work like ‘excuse me’ here.",
+                      "answer": "すみません",
+                      "choices": [
+                        "はじめまして",
+                        "すみません",
+                        "アダです"
+                      ]
+                    },
+                    {
+                      "id": "thanks-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "thanks-objective",
+                      "prompt": "ありがとうございます is more polite than ありがとう.",
+                      "explanation": "The longer form includes the polite ending ございます.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "thanks-card-1",
+                      "objectiveId": "thanks-objective",
+                      "front": "Type ‘excuse me’ in Japanese kana or romaji.",
+                      "back": "すみません",
+                      "explanation": "The same phrase can express an apology in context.",
+                      "answers": [
+                        "すみません",
+                        "sumimasen"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "thanks-card-2",
+                      "objectiveId": "thanks-objective",
+                      "front": "What is the function of ありがとうございます?",
+                      "back": "polite thanks",
+                      "explanation": "It is a polite way to say thank you.",
+                      "answers": [
+                        "polite thanks",
+                        "thank you",
+                        "to thank someone"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

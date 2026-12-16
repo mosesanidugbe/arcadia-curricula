@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "ss3-mathematics-essentials",
+      "version": 1,
+      "description": "Practise linear equations, factorising quadratics, and percentage change through short worked examples and recall questions.",
+      "author": "Arcadia",
+      "category": "Mathematics",
+      "difficulty": "intermediate",
+      "language": "en-NG",
+      "featured": true,
+      "prerequisites": [
+        "Basic arithmetic"
+      ]
+    },
+    {
+      "id": "javascript-fundamentals",
+      "version": 1,
+      "description": "Learn when to use const or let, write exact comparisons, and trace function inputs and return values.",
+      "author": "Arcadia",
+      "category": "Computing",
+      "difficulty": "beginner",
+      "language": "en",
+      "featured": true,
+      "prerequisites": []
+    },
+    {
+      "id": "beginner-japanese",
+      "version": 1,
+      "description": "Learn common greetings, a short self-introduction and polite ways to thank or get someone’s attention. Includes kana and romaji.",
+      "author": "Arcadia",
+      "category": "Languages",
+      "difficulty": "beginner",
+      "language": "en",
+      "featured": false,
+      "prerequisites": []
+    },
+    {
+      "id": "english-academic-vocabulary",
+      "version": 1,
+      "description": "Use precise vocabulary for arguments, project constraints and cautious conclusions, with campus examples.",
+      "author": "Arcadia",
+      "category": "Languages",
+      "difficulty": "intermediate",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": [
+        "Intermediate English"
+      ]
+    },
+    {
+      "id": "introductory-statistics",
+      "version": 1,
+      "description": "Identify kinds of data, calculate useful summaries, and avoid overclaiming from convenience samples.",
+      "author": "Arcadia",
+      "category": "Data and research",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": true,
+      "prerequisites": [
+        "Basic arithmetic"
+      ]
+    },
+    {
+      "id": "research-and-citation",
+      "version": 1,
+      "description": "Turn a broad topic into an answerable question, evaluate sources, and paraphrase with attribution.",
+      "author": "Arcadia",
+      "category": "Data and research",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": []
+    },
+    {
+      "id": "spreadsheet-foundations",
+      "version": 1,
+      "description": "Build reliable spreadsheet formulas with ranges, fixed references and functions for study records.",
+      "author": "Arcadia",
+      "category": "Digital skills",
+      "difficulty": "beginner",
+      "language": "en-NG",
+      "featured": false,
+      "prerequisites": []
+    }
+  ]
+}

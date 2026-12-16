@@ -1,0 +1,294 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "introductory-statistics",
+  "version": 1,
+  "title": "Introductory Statistics for University",
+  "schools": [
+    {
+      "id": "introductory-statistics-school",
+      "title": "Data and research",
+      "programmes": [
+        {
+          "id": "introductory-statistics-programme",
+          "title": "Introductory Statistics for University",
+          "description": "Identify kinds of data, calculate useful summaries, and avoid overclaiming from convenience samples.",
+          "chapters": [
+            {
+              "id": "introductory-statistics-chapter",
+              "title": "Describing data and samples",
+              "description": "Identify kinds of data, calculate useful summaries, and avoid overclaiming from convenience samples.",
+              "lessons": [
+                {
+                  "id": "variables",
+                  "title": "Types of data",
+                  "description": "Distinguish recorded categories from numeric measurements.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "variables-objective",
+                      "title": "Distinguish recorded categories from numeric measurements."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A categorical variable records a group, such as faculty or transport mode. A quantitative variable records counts or measurements, such as number of books or travel time in minutes. Numeric-looking labels are not necessarily quantitative."
+                    },
+                    {
+                      "type": "text",
+                      "text": "A count is discrete when it takes separate values, such as 0, 1 or 2 workshops attended. A measurement like walking time is often treated as continuous, even if it is rounded in a spreadsheet."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "variables-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "variables-objective",
+                      "prompt": "Which is categorical?",
+                      "explanation": "A department name identifies a group, not a measurement.",
+                      "answer": "Department name",
+                      "choices": [
+                        "Height in centimetres",
+                        "Number of registered courses",
+                        "Department name"
+                      ]
+                    },
+                    {
+                      "id": "variables-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "variables-objective",
+                      "prompt": "A student identification number is necessarily a meaningful quantitative measurement.",
+                      "explanation": "The digits label a person. Arithmetic on those labels does not measure anything.",
+                      "answer": false
+                    },
+                    {
+                      "id": "variables-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "variables-objective",
+                      "prompt": "Which is a discrete count?",
+                      "explanation": "A count of sessions takes whole-number values.",
+                      "answer": "Number of tutorial sessions attended",
+                      "choices": [
+                        "Time spent reading",
+                        "Number of tutorial sessions attended",
+                        "Walking distance in kilometres"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "variables-card-1",
+                      "objectiveId": "variables-objective",
+                      "front": "What data type records groups, such as faculty names?",
+                      "back": "categorical",
+                      "explanation": "Category labels do not become measures just because they use numbers.",
+                      "answers": [
+                        "categorical",
+                        "categorical data"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "variables-card-2",
+                      "objectiveId": "variables-objective",
+                      "front": "Is the number of books borrowed discrete or continuous?",
+                      "back": "discrete",
+                      "explanation": "Only whole numbers make sense for this count.",
+                      "answers": [
+                        "discrete"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "typical-values",
+                  "title": "Mean, median and spread",
+                  "description": "Compute summary measures and recognise the effect of an outlier.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "variables"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "typical-values-objective",
+                      "title": "Compute summary measures and recognise the effect of an outlier."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "The arithmetic mean is the sum divided by the number of values. The median is the middle value after sorting; with an even sample size, take the mean of the two middle values. The range is maximum minus minimum."
+                    },
+                    {
+                      "type": "text",
+                      "text": "For commute times of 15, 20, 25, 30 and 90 minutes, the median is 25, the mean is 36, and the range is 75. A single unusually long commute pulls the mean upward. The median and mean answer different questions; inspect the data and explain your choice."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "typical-values-exercise-1",
+                      "type": "fill",
+                      "objectiveId": "typical-values-objective",
+                      "prompt": "Find the median of 2, 4, 10 and 14. Enter just the number.",
+                      "explanation": "Average the middle two values: (4 + 10) ÷ 2 = 7.",
+                      "answer": [
+                        "7"
+                      ]
+                    },
+                    {
+                      "id": "typical-values-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "typical-values-objective",
+                      "prompt": "Find the range of 11, 18 and 26.",
+                      "explanation": "The range is 26 − 11.",
+                      "answer": [
+                        "15"
+                      ]
+                    },
+                    {
+                      "id": "typical-values-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "typical-values-objective",
+                      "prompt": "Which measure of centre is generally less sensitive to a single extreme value?",
+                      "explanation": "The median is based on positions rather than the magnitude of every observation.",
+                      "answer": "Median",
+                      "choices": [
+                        "Median",
+                        "Mean",
+                        "Sum"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "typical-values-card-1",
+                      "objectiveId": "typical-values-objective",
+                      "front": "What word means the middle of ordered data (or the mean of two middle values)?",
+                      "back": "median",
+                      "explanation": "Sort the data before finding it.",
+                      "answers": [
+                        "median"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "typical-values-card-2",
+                      "objectiveId": "typical-values-objective",
+                      "front": "What measure is the maximum minus the minimum?",
+                      "back": "range",
+                      "explanation": "It summarises overall spread, but depends on only two observations.",
+                      "answers": [
+                        "range"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "sampling",
+                  "title": "Samples and careful claims",
+                  "description": "Identify convenience sampling and distinguish association from causation.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "typical-values"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "sampling-objective",
+                      "title": "Identify convenience sampling and distinguish association from causation."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A population is the entire group of interest; a sample is the part you observe. Surveying friends in one department can be useful for quick feedback, but that convenience sample may not represent the entire university."
+                    },
+                    {
+                      "type": "text",
+                      "text": "An association means two variables vary together; it does not tell you by itself whether one causes the other. If students who attend tutorials also score higher, earlier preparation could influence both attendance and scores. A study design and additional evidence are needed for a causal claim."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "sampling-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "sampling-objective",
+                      "prompt": "A student asks whoever is nearby to answer a survey. Which design is this?",
+                      "explanation": "The people were chosen because access was convenient.",
+                      "answer": "Convenience sampling",
+                      "choices": [
+                        "A university census",
+                        "A guaranteed representative sample",
+                        "Convenience sampling"
+                      ]
+                    },
+                    {
+                      "id": "sampling-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "sampling-objective",
+                      "prompt": "An observed association is by itself proof that one variable caused the other.",
+                      "explanation": "A third variable or other explanations can produce the association.",
+                      "answer": false
+                    },
+                    {
+                      "id": "sampling-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "sampling-objective",
+                      "prompt": "The target is all first-year students, but 100 are surveyed. What are the 100?",
+                      "explanation": "The surveyed students are the part of the population actually observed.",
+                      "answer": "The sample",
+                      "choices": [
+                        "The measurement units",
+                        "The sample",
+                        "The population"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "sampling-card-1",
+                      "objectiveId": "sampling-objective",
+                      "front": "What term means the entire group being studied?",
+                      "back": "population",
+                      "explanation": "A sample is the part of that group observed.",
+                      "answers": [
+                        "population"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "sampling-card-2",
+                      "objectiveId": "sampling-objective",
+                      "front": "What term means the group actually observed from a population?",
+                      "back": "sample",
+                      "explanation": "A well-designed sample helps support conclusions about a population.",
+                      "answers": [
+                        "sample"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

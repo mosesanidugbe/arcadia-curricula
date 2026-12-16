@@ -1,0 +1,292 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "ss3-mathematics-essentials",
+  "version": 1,
+  "title": "SS3 Mathematics Essentials",
+  "schools": [
+    {
+      "id": "ss3-mathematics-essentials-school",
+      "title": "Mathematics",
+      "programmes": [
+        {
+          "id": "ss3-mathematics-essentials-programme",
+          "title": "SS3 Mathematics Essentials",
+          "description": "Practise linear equations, factorising quadratics, and percentage change through short worked examples and recall questions.",
+          "chapters": [
+            {
+              "id": "ss3-mathematics-essentials-chapter",
+              "title": "Algebra and percentages",
+              "description": "Practise linear equations, factorising quadratics, and percentage change through short worked examples and recall questions.",
+              "lessons": [
+                {
+                  "id": "linear-equations",
+                  "title": "Linear equations",
+                  "description": "Find an unknown by keeping both sides in balance.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "linear-equations-objective",
+                      "title": "Find an unknown by keeping both sides in balance."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "An equation says two expressions are equal. Make the same change on both sides to preserve equality. In 3x + 5 = 20, subtract 5 on both sides to get 3x = 15, then divide both sides by 3 to get x = 5."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Check by substitution: 3(5) + 5 = 20. A consistent method also helps with word problems. If a campus event ticket costs ₦700 and a group pays ₦3,500 in all, 700t = 3,500 gives t = 5."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "linear-equations-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "linear-equations-objective",
+                      "prompt": "Which step isolates 4x in 4x − 3 = 13?",
+                      "explanation": "Adding 3 undoes subtracting 3.",
+                      "answer": "Add 3 to both sides",
+                      "choices": [
+                        "Subtract 3 from both sides",
+                        "Multiply both sides by 3",
+                        "Add 3 to both sides"
+                      ]
+                    },
+                    {
+                      "id": "linear-equations-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "linear-equations-objective",
+                      "prompt": "Solve 2x + 9 = 21. Enter just the value of x.",
+                      "explanation": "Subtract 9, then divide 12 by 2.",
+                      "answer": [
+                        "6"
+                      ]
+                    },
+                    {
+                      "id": "linear-equations-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "linear-equations-objective",
+                      "prompt": "x = 3 is a solution of 2x + 1 = 7.",
+                      "explanation": "Substituting gives 2(3) + 1 = 7.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "linear-equations-card-1",
+                      "objectiveId": "linear-equations-objective",
+                      "front": "What is x in 5x = 35?",
+                      "back": "7",
+                      "explanation": "Divide both sides by 5.",
+                      "answers": [
+                        "7"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "linear-equations-card-2",
+                      "objectiveId": "linear-equations-objective",
+                      "front": "What operation undoes addition?",
+                      "back": "subtraction",
+                      "explanation": "Use the inverse operation to isolate the unknown.",
+                      "answers": [
+                        "subtraction"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "quadratics",
+                  "title": "Factorising quadratics",
+                  "description": "Use the zero-product rule to solve factorable quadratics.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "linear-equations"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "quadratics-objective",
+                      "title": "Use the zero-product rule to solve factorable quadratics."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "For x² + bx + c, look for two numbers that add to b and multiply to c. For x² + 5x + 6, 2 + 3 = 5 and 2 × 3 = 6, so it factors as (x + 2)(x + 3)."
+                    },
+                    {
+                      "type": "text",
+                      "text": "To solve x² + 5x + 6 = 0, use the zero-product rule: at least one factor must be zero. Solve each factor separately to get x = −2 or x = −3. If the quadratic is equal to another number, rearrange to zero before applying the rule."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "quadratics-exercise-1",
+                      "type": "multi",
+                      "objectiveId": "quadratics-objective",
+                      "prompt": "Which values solve x² − x − 6 = 0?",
+                      "explanation": "The factors are (x − 3)(x + 2).",
+                      "answer": [
+                        "3",
+                        "−2"
+                      ],
+                      "choices": [
+                        "−3",
+                        "2",
+                        "3",
+                        "−2"
+                      ]
+                    },
+                    {
+                      "id": "quadratics-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "quadratics-objective",
+                      "prompt": "The roots of (x − 4)(x + 5) = 0 are −5 and what?",
+                      "explanation": "x − 4 is zero when x = 4.",
+                      "answer": [
+                        "4"
+                      ]
+                    },
+                    {
+                      "id": "quadratics-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "quadratics-objective",
+                      "prompt": "(x + 2)(x + 3) = 12 implies that one factor is 0.",
+                      "explanation": "The zero-product rule applies only when the product equals zero.",
+                      "answer": false
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "quadratics-card-1",
+                      "objectiveId": "quadratics-objective",
+                      "front": "In x² + 7x + 12, what positive factor pair multiplies to 12 and adds to 7?",
+                      "back": "3 and 4",
+                      "explanation": "The pair gives (x + 3)(x + 4).",
+                      "answers": [
+                        "3 and 4",
+                        "4 and 3",
+                        "3, 4",
+                        "4, 3"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "quadratics-card-2",
+                      "objectiveId": "quadratics-objective",
+                      "front": "The expression (x − 8)(x + 1) has roots −1 and what?",
+                      "back": "8",
+                      "explanation": "Set x − 8 equal to zero.",
+                      "answers": [
+                        "8"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "percent-change",
+                  "title": "Percentages in everyday problems",
+                  "description": "Calculate percentage change using the original value.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "quadratics"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "percent-change-objective",
+                      "title": "Calculate percentage change using the original value."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A percentage compares a quantity with 100. To compute a percentage change, divide the difference by the original value and multiply by 100. When a textbook goes from ₦4,000 to ₦4,600, the increase is ₦600 ÷ ₦4,000 × 100 = 15%."
+                    },
+                    {
+                      "type": "text",
+                      "text": "Successive percentage changes operate on different bases. Increasing a ₦2,000 item by 10% gives ₦2,200; a 10% discount on ₦2,200 gives ₦1,980. Multipliers make that easy to check: 2,000 × 1.1 × 0.9 = 1,980."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "percent-change-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "percent-change-objective",
+                      "prompt": "Which value is the denominator for the percentage change from ₦6,000 to ₦5,100?",
+                      "explanation": "The denominator is the original value, regardless of the direction of change.",
+                      "answer": "₦6,000",
+                      "choices": [
+                        "₦6,000",
+                        "₦900",
+                        "₦5,100"
+                      ]
+                    },
+                    {
+                      "id": "percent-change-exercise-2",
+                      "type": "fill",
+                      "objectiveId": "percent-change-objective",
+                      "prompt": "An item falls from ₦5,000 to ₦4,250. What is the percentage decrease? Enter the number without %.",
+                      "explanation": "750 ÷ 5,000 × 100 = 15.",
+                      "answer": [
+                        "15"
+                      ]
+                    },
+                    {
+                      "id": "percent-change-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "percent-change-objective",
+                      "prompt": "A 20% increase followed by a 20% decrease always returns a positive price to its starting value.",
+                      "explanation": "The changes have different bases: 1.2 × 0.8 = 0.96.",
+                      "answer": false
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "percent-change-card-1",
+                      "objectiveId": "percent-change-objective",
+                      "front": "Write the multiplier for a 25% discount.",
+                      "back": "0.75",
+                      "explanation": "The buyer pays 75% of the original price.",
+                      "answers": [
+                        "0.75"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "percent-change-card-2",
+                      "objectiveId": "percent-change-objective",
+                      "front": "If a value rises from 200 to 240, what is the percentage increase? Enter just the number.",
+                      "back": "20",
+                      "explanation": "(240 − 200) ÷ 200 × 100 = 20.",
+                      "answers": [
+                        "20"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

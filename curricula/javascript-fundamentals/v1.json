@@ -1,0 +1,288 @@
+{
+  "format": "arcadia.curriculum",
+  "schemaVersion": 1,
+  "id": "javascript-fundamentals",
+  "version": 1,
+  "title": "JavaScript Fundamentals",
+  "schools": [
+    {
+      "id": "javascript-fundamentals-school",
+      "title": "Computing",
+      "programmes": [
+        {
+          "id": "javascript-fundamentals-programme",
+          "title": "JavaScript Fundamentals",
+          "description": "Learn when to use const or let, write exact comparisons, and trace function inputs and return values.",
+          "chapters": [
+            {
+              "id": "javascript-fundamentals-chapter",
+              "title": "First steps in JavaScript",
+              "description": "Learn when to use const or let, write exact comparisons, and trace function inputs and return values.",
+              "lessons": [
+                {
+                  "id": "values-and-bindings",
+                  "title": "Values and bindings",
+                  "description": "Use const and let correctly to bind values.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "values-and-bindings-objective",
+                      "title": "Use const and let correctly to bind values."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A binding gives a value a name. const declares a binding you cannot reassign; let declares one you can reassign. Use const by default, and let when the binding must change."
+                    },
+                    {
+                      "type": "text",
+                      "text": "The binding and its value are separate ideas. With const items = [], pushing a value into items mutates the array but doesn't reassign items. Writing items = [] would attempt reassignment."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "values-and-bindings-exercise-1",
+                      "type": "choice",
+                      "objectiveId": "values-and-bindings-objective",
+                      "prompt": "A running count will change. Which declaration keyword fits?",
+                      "explanation": "let allows reassignment.",
+                      "answer": "let",
+                      "choices": [
+                        "const",
+                        "return",
+                        "let"
+                      ]
+                    },
+                    {
+                      "id": "values-and-bindings-exercise-2",
+                      "type": "output",
+                      "objectiveId": "values-and-bindings-objective",
+                      "prompt": "What does the code print?",
+                      "explanation": "count starts at 2 and increases by 3.",
+                      "code": "let count = 2;\ncount += 3;\nconsole.log(count);",
+                      "answer": [
+                        "5"
+                      ]
+                    },
+                    {
+                      "id": "values-and-bindings-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "values-and-bindings-objective",
+                      "prompt": "const prevents every change to the contents of an array.",
+                      "explanation": "const prevents reassignment of the binding, not array mutation.",
+                      "answer": false
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "values-and-bindings-card-1",
+                      "objectiveId": "values-and-bindings-objective",
+                      "front": "Which keyword declares a binding that cannot be reassigned?",
+                      "back": "const",
+                      "explanation": "Use const when the binding does not need to change.",
+                      "answers": [
+                        "const"
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "values-and-bindings-card-2",
+                      "objectiveId": "values-and-bindings-objective",
+                      "front": "Which keyword declares a binding that may be reassigned?",
+                      "back": "let",
+                      "explanation": "let permits a new value to be assigned to the binding.",
+                      "answers": [
+                        "let"
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "conditions",
+                  "title": "Conditions and comparisons",
+                  "description": "Use strict equality and make a decision with if.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "values-and-bindings"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "conditions-objective",
+                      "title": "Use strict equality and make a decision with if."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A comparison produces true or false. Strict equality (===) compares without converting types: 7 === '7' is false. When input arrives as text, convert it deliberately if you need arithmetic."
+                    },
+                    {
+                      "type": "text",
+                      "text": "An if statement runs its block if the condition is truthy. When an else block is present, it runs otherwise. Test boundaries on purpose: score >= 50 includes 50, but score > 50 does not."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "conditions-exercise-1",
+                      "type": "output",
+                      "objectiveId": "conditions-objective",
+                      "prompt": "What does this code print?",
+                      "explanation": "50 is included by >=.",
+                      "code": "const score = 50;\nif (score >= 50) console.log('pass');\nelse console.log('retry');",
+                      "answer": [
+                        "pass"
+                      ]
+                    },
+                    {
+                      "id": "conditions-exercise-2",
+                      "type": "boolean",
+                      "objectiveId": "conditions-objective",
+                      "prompt": "7 === '7' evaluates to true.",
+                      "explanation": "The operands have different types, so strict equality is false.",
+                      "answer": false
+                    },
+                    {
+                      "id": "conditions-exercise-3",
+                      "type": "choice",
+                      "objectiveId": "conditions-objective",
+                      "prompt": "Which check includes 18 as well as larger values?",
+                      "explanation": ">= means greater than or equal to.",
+                      "answer": "age >= 18",
+                      "choices": [
+                        "age < 18",
+                        "age >= 18",
+                        "age > 18"
+                      ]
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "conditions-card-1",
+                      "objectiveId": "conditions-objective",
+                      "front": "Type the strict equality operator.",
+                      "back": "===",
+                      "explanation": "Strict equality avoids type coercion.",
+                      "answers": [
+                        "==="
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "conditions-card-2",
+                      "objectiveId": "conditions-objective",
+                      "front": "Type the operator for greater than or equal to.",
+                      "back": ">=",
+                      "explanation": "Equality is included at the boundary.",
+                      "answers": [
+                        ">="
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    }
+                  ]
+                },
+                {
+                  "id": "functions",
+                  "title": "Functions and return values",
+                  "description": "Call a function with inputs and use its return value.",
+                  "minutes": 8,
+                  "kind": "lesson",
+                  "prerequisites": [
+                    "conditions"
+                  ],
+                  "passPercent": 80,
+                  "objectives": [
+                    {
+                      "id": "functions-objective",
+                      "title": "Call a function with inputs and use its return value."
+                    }
+                  ],
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "text": "A function can receive named inputs called parameters. Values passed at a call site are arguments. A function with return can provide a value to the caller; printing a value is a separate action."
+                    },
+                    {
+                      "type": "text",
+                      "text": "For a function declaring two numeric parameters, extra conversions are not automatic. If you intend to add numbers, pass numbers. The addition operator can concatenate strings when one operand becomes a string."
+                    }
+                  ],
+                  "exercises": [
+                    {
+                      "id": "functions-exercise-1",
+                      "type": "output",
+                      "objectiveId": "functions-objective",
+                      "prompt": "What is printed?",
+                      "explanation": "The function returns 3 × 4 and console.log prints that value.",
+                      "code": "function area(width, height) {\n  return width * height;\n}\nconsole.log(area(3, 4));",
+                      "answer": [
+                        "12"
+                      ]
+                    },
+                    {
+                      "id": "functions-exercise-2",
+                      "type": "choice",
+                      "objectiveId": "functions-objective",
+                      "prompt": "Which statement sends a value back to the caller?",
+                      "explanation": "return supplies a value to the caller. console.log prints a value.",
+                      "answer": "return total;",
+                      "choices": [
+                        "return total;",
+                        "console.log(total);",
+                        "const total = 0;"
+                      ]
+                    },
+                    {
+                      "id": "functions-exercise-3",
+                      "type": "boolean",
+                      "objectiveId": "functions-objective",
+                      "prompt": "In function double(n), n is a parameter.",
+                      "explanation": "n is the name that receives the argument at the call site.",
+                      "answer": true
+                    }
+                  ],
+                  "flashcards": [
+                    {
+                      "id": "functions-card-1",
+                      "objectiveId": "functions-objective",
+                      "front": "What keyword sends a value back to a function's caller?",
+                      "back": "return",
+                      "explanation": "return also ends execution of the current function.",
+                      "answers": [
+                        "return"
+                      ],
+                      "normalization": "exact",
+                      "mode": "typed"
+                    },
+                    {
+                      "id": "functions-card-2",
+                      "objectiveId": "functions-objective",
+                      "front": "What term describes the value passed at a function call?",
+                      "back": "argument",
+                      "explanation": "A parameter is a name in the function definition.",
+                      "answers": [
+                        "argument"
+                      ],
+                      "normalization": "text",
+                      "mode": "typed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
